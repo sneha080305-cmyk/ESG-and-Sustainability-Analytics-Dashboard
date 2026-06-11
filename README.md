@@ -1,90 +1,44 @@
-# 🌍 ESG Meteor — Analytics Dashboard
+# ESG Meteor
 
-A professional ESG (Environmental, Social & Governance) analytics dashboard built with Python, Streamlit, and Plotly. Tracks sustainability metrics across multiple companies with ML-powered insights and risk assessment.
-
-![ESG Meteor Dashboard](https://img.shields.io/badge/Built%20With-Streamlit-FF4B4B?style=flat&logo=streamlit)
-![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-27A376?style=flat)
+ESG analytics dashboard for tracking Environmental, Social, and Governance metrics across companies. Built with Streamlit and Plotly.
 
 ---
 
-## ✨ Features
+## What it does
 
-- **📊 Executive Overview** — KPI cards, score gauges, ESG trend lines, and radar chart vs sector benchmarks
-- **🌍 Environmental** — Carbon emissions, energy mix, water usage, waste tracking, and heatmaps
-- **👥 Social** — Workforce diversity, safety incidents, employee satisfaction, community investment
-- **🏛️ Governance** — Board diversity, compliance scores, ethics violations, pay ratio tracking
-- **📈 Benchmarking** — Cross-company comparisons and K-Means ML clustering into performance tiers
-- **⚠️ Risk Assessment** — Automated risk register, risk matrix, and 6-month ESG score forecast
+Six pages, each focused on a different part of ESG reporting:
 
----
+- **Overview** — high-level scores, trend lines, radar chart vs sector average
+- **Environmental** — emissions, energy mix, water, waste
+- **Social** — gender split, safety incidents, satisfaction, community spend
+- **Governance** — board diversity, compliance, ethics, pay ratio
+- **Benchmarking** — cross-company comparison + K-Means clustering
+- **Risk Assessment** — risk register, likelihood/impact matrix, 6-month forecast
 
-## 🖥️ Preview
-
-> Dark sidebar · Light content area · Green accent theme inspired by ESG Meteor
+Data is synthetic but modeled to be realistic — improving trends, sector-specific baselines, noise included.
 
 ---
 
-## 🚀 Getting Started
+## Running locally
 
-### Prerequisites
-- Python 3.8 or higher
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/esg-dashboard.git
-   cd esg-dashboard
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install streamlit plotly scikit-learn pandas numpy
-   ```
-
-3. **Run the app**
-   ```bash
-   python -m streamlit run esg_dashboard.py
-   ```
-
-4. Open your browser at `http://localhost:8501`
-
----
-
-## 📁 Project Structure
-
-```
-esg-dashboard/
-│
-├── esg_dashboard.py   # Main application file
-└── README.md          # Project documentation
+```bash
+pip install streamlit plotly scikit-learn pandas numpy
+python -m streamlit run esg_dashboard.py
 ```
 
----
-
-## 🛠️ Tech Stack
-
-| Tool | Purpose |
-|------|---------|
-| [Streamlit](https://streamlit.io) | Web app framework |
-| [Plotly](https://plotly.com/python) | Interactive charts |
-| [Pandas](https://pandas.pydata.org) | Data manipulation |
-| [Scikit-learn](https://scikit-learn.org) | K-Means clustering & forecasting |
-| [NumPy](https://numpy.org) | Numerical computation |
+Then open `http://localhost:8501`.
 
 ---
 
-## ☁️ Deploy on Streamlit Cloud
+## Stack
 
-1. Push this repo to GitHub
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect your GitHub account and select this repo
-4. Set the main file path to `esg_dashboard.py`
-5. Click **Deploy**
+- Streamlit
+- Plotly
+- Pandas / NumPy
+- Scikit-learn (K-Means + linear regression)
 
 ---
 
-## 📄 License
+## Deploy
 
-This project is licensed under the MIT License.
+Easiest way is [Streamlit Cloud](https://share.streamlit.io) — connect your GitHub repo, point it at `esg_dashboard.py`, done.
